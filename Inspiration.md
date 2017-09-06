@@ -5,3 +5,18 @@ http://teropa.info/blog/2016/07/28/javascript-systems-music.html
 
 Web Audio Designer:
 https://github.com/g200kg/webaudiodesigner
+
+BBC Radiophonic Workshop Ring Modulator:
+http://webaudio.prototyping.bbc.co.uk/ring-modulator/
+
+BBC Radiophonic Workshop Tape Loops:
+http://webaudio.prototyping.bbc.co.uk/tapeloops/
+
+BBC Radiophonic Workshop Gunfire Effects:
+http://webaudio.prototyping.bbc.co.uk/gunfire/
+
+BBC Radiophonic Workshop Wobbulator:
+http://webaudio.prototyping.bbc.co.uk/wobbulator/
+
+Recreating the THX Deep Note:
+http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/
