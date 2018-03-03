@@ -1,7 +1,8 @@
 
 Here's a LabSound Hello World. It plays A440 for one second.
 
-'''
+'''c++
+
     int main(int, char**)
     {
         auto context = lab::MakeRealtimeAudioContext();
