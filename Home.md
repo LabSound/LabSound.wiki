@@ -4,7 +4,7 @@ Here's a LabSound Hello World. It plays A440 for one second.
 ```c++
 
 ```
-    int main(int, char**)
+    int main()
     {
         auto context = lab::MakeRealtimeAudioContext();
         auto oscillator = std::make_shared<OscillatorNode>(context->sampleRate());
