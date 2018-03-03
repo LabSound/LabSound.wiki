@@ -3,7 +3,7 @@ Here's a LabSound Hello World. It plays A440 for one second.
 
 ```c++
 
-    int main(int, char**)
+    int main()
     {
         auto context = lab::MakeRealtimeAudioContext();
         
@@ -25,11 +25,7 @@ Here's a LabSound Hello World. It plays A440 for one second.
             oscillator->start(0.0f); 
         };
 
-        const int seconds = 4;
-        for (int t = 0; t < seconds; ++t)
-        {
-            std::this_thread::sleep_for(std::chrono::seconds(1)); 
-        }
+        std::this_thread::sleep_for(std::chrono::seconds(1)); 
         return 0;
     }
 ```
