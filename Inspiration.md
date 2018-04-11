@@ -6,6 +6,9 @@ http://teropa.info/blog/2016/07/28/javascript-systems-music.html
 Web Audio Designer:
 https://github.com/g200kg/webaudiodesigner
 
+Some nicely designed web controls:
+https://github.com/ryoyakawai/webaudio-controls
+
 BBC Radiophonic Workshop Ring Modulator:
 http://webaudio.prototyping.bbc.co.uk/ring-modulator/
 
