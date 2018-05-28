@@ -24,5 +24,8 @@ http://webaudio.prototyping.bbc.co.uk/wobbulator/
 Analysis of the Doctor Who Theme Song:
 https://www.dwtheme.com/
 
+The THX Deep Note score: 
+https://twitter.com/THX/status/1000077588415447040
+
 Recreating the THX Deep Note:
 http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/
