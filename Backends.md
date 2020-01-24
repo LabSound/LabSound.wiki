@@ -8,3 +8,6 @@ Other backends might be useful, such as NFDriver (https://github.com/spotify/NFD
 | --------- |:-------:|:-----:|:-----:|:---:|:-------:|
 | RtAudio   | :musical_note: | :musical_note: | :musical_note: | :crying_cat_face:  | :crying_cat_face: |
 | Miniaudio |  :musical_note:  |  :musical_note: |  :musical_note: | :musical_note:| :musical_note:  |
+| Offline   |  :musical_note:  |  :musical_note: |  :musical_note: | :musical_note:| :musical_note:  |
+
+The Offline context renders to memory, and can compute any requested number of frames.
