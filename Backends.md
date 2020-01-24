@@ -4,10 +4,7 @@ The backend architecture of LabSound was streamlined to make it easy to swap in 
 
 Other backends might be useful, such as NFDriver (https://github.com/spotify/NFDriver) which offers cross-platform low latency performance.
 
-+-----------+---------+-------+-------+-----+---------+
 |           | Windows | MacOS | Linux | iOS | Android |
 +-----------+---------+-------+-------+-----+---------+
 | RtAudio   |   X     |   X   |   X   |     |         |
-+-----------+---------+-------+-------+-----+---------+
 | Miniaudio |   X     |   X   |   X   |  X  |   X     |
-+-----------+---------+-------+-------+-----+---------+
