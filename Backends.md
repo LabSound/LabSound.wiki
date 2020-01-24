@@ -4,6 +4,12 @@ The backend architecture of LabSound was streamlined to make it easy to swap in 
 
 Other backends might be useful, such as NFDriver (https://github.com/spotify/NFDriver) which offers cross-platform low latency performance.
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 |           | Windows | MacOS | Linux | iOS | Android |
 +-----------+---------+-------+-------+-----+---------+
 | RtAudio   |   X     |   X   |   X   |     |         |
