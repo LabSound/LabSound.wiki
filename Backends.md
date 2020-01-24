@@ -6,5 +6,5 @@ Other backends might be useful, such as NFDriver (https://github.com/spotify/NFD
 
 |           | Windows | MacOS | Linux | iOS | Android |
 | --------- |:-------:|:-----:|:-----:|:---:|:-------:|
-| RtAudio   |   X     |   X   |   X   |     |         |
-| Miniaudio |   X     |   X   |   X   |  X  |   X     |
+| RtAudio   | :musical_note: | :musical_note: | :musical_note: |     |         |
+| Miniaudio |  :musical_note:  |  :musical_note: |  :musical_note: | :musical_note:| :musical_note:  |
