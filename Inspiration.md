@@ -2,22 +2,17 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 
 ## Artists
 
-Recreating The Works of Steve Reich and Brian Eno:
-http://teropa.info/blog/2016/07/28/javascript-systems-music.html
+* [Recreating The Works of Steve Reich and Brian Eno](http://teropa.info/blog/2016/07/28/javascript-systems-music.html)
 
 ## Analyzers, Visualizers, Interfaces
 
-Web Audio Designer:
-https://github.com/g200kg/webaudiodesigner
-
-Some nicely designed web controls:
-https://github.com/ryoyakawai/webaudio-controls
-
-[https://github.com/wizgrav/clubber] Music analysis tools
-[https://github.com/mattdesl/polartone] Polar Tone audio visualizer
-[https://github.com/pverrecchia/OpenDAW] Open DAW (using WebAudio)
-[http://scistatcalc.blogspot.com/2013/12/fft-calculator.html] Online FFT plotter
-[https://github.com/soulthreads/imgui-plot] ImGui waveform visualizer
+* [Web Audio Designer](https://github.com/g200kg/webaudiodesigner)
+* [Some nicely designed web controls](https://github.com/ryoyakawai/webaudio-controls)
+* [Music analysis tools](https://github.com/wizgrav/clubber)
+* [Polar Tone audio visualizer](https://github.com/mattdesl/polartone)
+* [Open DAW using WebAudio](https://github.com/pverrecchia/OpenDAW)
+* [Online FFT plotter](http://scistatcalc.blogspot.com/2013/12/fft-calculator.html)
+* [ImGui waveform visualizer](https://github.com/soulthreads/imgui-plot)
 
 
 ## Technical Inspiration
