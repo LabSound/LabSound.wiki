@@ -19,7 +19,7 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 
 ### Historical
 
-[http://www.effectrode.com/the-self-destructing-modules-behind-revolutionary-1956-sountrack-of-forbidden-planet/] Forbidden Planet synthesizer
+* [http://www.effectrode.com/the-self-destructing-modules-behind-revolutionary-1956-sountrack-of-forbidden-planet/] (Forbidden Planet synthesizer)
 
 
 ### BBC
