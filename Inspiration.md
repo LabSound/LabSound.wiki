@@ -38,7 +38,7 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 ## Spatialization
 
 * [Siggraph Asia 2018, Ambient Sound Propagation](http://www.cs.cornell.edu/projects/ambientsound/)
-[https://github.com/facebookincubator/Audio360] Ambisonic to binaural renderer
-[https://github.com/sfstoolbox/sfs-visualizer] Sound Field Visualizer
-[http://sfstoolbox.org/en/2.9.1/] Sound Field Synthesis
+* [Ambisonic to binaural renderer](https://github.com/facebookincubator/Audio360)
+* [Sound Field Visualizer](https://github.com/sfstoolbox/sfs-visualizer)
+* [Sound Field Synthesis](http://sfstoolbox.org/en/2.9.1/)
 
