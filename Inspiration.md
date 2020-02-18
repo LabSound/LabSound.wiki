@@ -19,37 +19,25 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 
 ### Historical
 
-* [http://www.effectrode.com/the-self-destructing-modules-behind-revolutionary-1956-sountrack-of-forbidden-planet/] (Forbidden Planet synthesizer)
+* [Forbidden Planet Synthesizer](http://www.effectrode.com/the-self-destructing-modules-behind-revolutionary-1956-sountrack-of-forbidden-planet/)
 
 
 ### BBC
 
-BBC Radiophonic Workshop Ring Modulator:
-http://webaudio.prototyping.bbc.co.uk/ring-modulator/
-
-BBC Radiophonic Workshop Tape Loops:
-http://webaudio.prototyping.bbc.co.uk/tapeloops/
-
-BBC Radiophonic Workshop Gunfire Effects:
-http://webaudio.prototyping.bbc.co.uk/gunfire/
-
-BBC Radiophonic Workshop Wobbulator:
-http://webaudio.prototyping.bbc.co.uk/wobbulator/
-
-Analysis of the Doctor Who Theme Song:
-https://www.dwtheme.com/
+* [BBC Radiophonic Workshop Ring Modulator](http://webaudio.prototyping.bbc.co.uk/ring-modulator/)
+* [BBC Radiophonic Workshop Tape Loops](http://webaudio.prototyping.bbc.co.uk/tapeloops/)
+* [BBC Radiophonic Workshop Gunfire Effects](http://webaudio.prototyping.bbc.co.uk/gunfire/)
+* [BBC Radiophonic Workshop Wobbulator](http://webaudio.prototyping.bbc.co.uk/wobbulator/)
+* [Analysis of the Doctor Who Theme Song](https://www.dwtheme.com/)
 
 ### THX
 
-The THX Deep Note score: 
-https://twitter.com/THX/status/1000077588415447040
-
-Recreating the THX Deep Note:
-http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/
+* [The THX Deep Note score](https://twitter.com/THX/status/1000077588415447040)
+* [Recreating the THX Deep Note](http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/)
 
 ## Spatialization
 
-[http://www.cs.cornell.edu/projects/ambientsound/] Siggraph Asia 2018, Ambient Sound Propagation
+* [Siggraph Asia 2018, Ambient Sound Propagation](http://www.cs.cornell.edu/projects/ambientsound/)
 [https://github.com/facebookincubator/Audio360] Ambisonic to binaural renderer
 [https://github.com/sfstoolbox/sfs-visualizer] Sound Field Visualizer
 [http://sfstoolbox.org/en/2.9.1/] Sound Field Synthesis
