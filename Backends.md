@@ -4,7 +4,7 @@ Historically, LabSound had bespoke backends for Windows and MacOS. Linux, and ot
 
 The backend architecture of LabSound was streamlined to make it easy to swap in new backends, and to make LabSound interoperable with other sound libraries that might be responsible for managing the audio hardware and playback.
 
-Other backends might be useful, such as NFDriver (https://github.com/spotify/NFDriver) which offers cross-platform low latency performance.
+Other backends might be useful, such as NFDriver (https://github.com/spotify/NFDriver) which offers cross-platform low latency performance. Pull Requests for new backends are welcome.
 
 |           | Windows | MacOS | Linux | iOS | Android |
 | --------- |:-------:|:-----:|:-----:|:---:|:-------:|
