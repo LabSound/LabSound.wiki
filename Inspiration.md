@@ -35,10 +35,3 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 * [The THX Deep Note score](https://twitter.com/THX/status/1000077588415447040)
 * [Recreating the THX Deep Note](http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/)
 
-## Spatialization
-
-* [Siggraph Asia 2018, Ambient Sound Propagation](http://www.cs.cornell.edu/projects/ambientsound/)
-* [Ambisonic to binaural renderer](https://github.com/facebookincubator/Audio360)
-* [Sound Field Visualizer](https://github.com/sfstoolbox/sfs-visualizer)
-* [Sound Field Synthesis](http://sfstoolbox.org/en/2.9.1/)
-
