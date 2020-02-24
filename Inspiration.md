@@ -14,6 +14,9 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 * [Online FFT plotter](http://scistatcalc.blogspot.com/2013/12/fft-calculator.html)
 * [ImGui waveform visualizer](https://github.com/soulthreads/imgui-plot)
 
+## Synthesizers
+
+* [Wavetable synthesizer](https://github.com/modosc/wavetable-synth)
 
 ## Technical Inspiration
 
