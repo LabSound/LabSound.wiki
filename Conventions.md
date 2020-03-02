@@ -9,4 +9,7 @@
 * int is preferred for small counts
 * loops should prefer the natural type reflecting the above.
 
+## clang-format
+
+There is a clang-format file at the root of the project. Code should be formatted with this file before committing. It is still a work in progress, and could change in the future.
 
