@@ -1,0 +1,12 @@
+# Coding and Stylistic Conventions
+
+## POD Types
+
+* Double is preferred for time measured in seconds
+* int64_t is preferred for frame and sample counts to facilitate calculations with negative values
+* uint64_t is preferred for indexing into buffers
+* size_t is preferred for memory sizes, whether it be bytes, words, or some other counter
+* int is preferred for small counts
+* loops should prefer the natural type reflecting the above.
+
+
