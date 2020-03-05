@@ -2,7 +2,7 @@
 
 ## POD Types
 
-[] double is preferred for temporal long counts measured in seconds
+[checkbox:unchecked] double is preferred for temporal long counts measured in seconds
 [] int64_t is preferred for integer long counts, such as elapsed frame counts
 [] float may be used for durations less than a day, measured in seconds
 [] float is preferred for gains, angles, and physical distances and velocities
