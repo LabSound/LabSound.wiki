@@ -2,13 +2,12 @@
 
 ## POD Types
 
-* Double is preferred for time measured in seconds, where the value may be any value
-* Float may be used for time measured in seconds, where the value is relative to the present time
-* Float is preferred for gains and physical distances and velocities
-* int64_t is preferred for frame and sample counts to facilitate calculations with negative values
-* uint64_t is preferred for indexing into buffers
+* double is preferred for temporal long counts measured in seconds
+* int64_t is preferred for integer long counts, such as frame counts
+* float may be used for durations less than a day, measured in seconds
+* float is preferred for gains, angles, and physical distances and velocities
 * size_t is preferred for memory sizes, whether it be bytes, words, or some other counter
-* int is preferred for small counts
+* int is preferred for small counts, and buffer indexing
 * loops should prefer the natural type reflecting the above.
 
 
