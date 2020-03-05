@@ -11,7 +11,7 @@
 - [X] int is preferred for audio buffer frame indexing
 - [ ] loops should prefer the natural type reflecting the above.
 
-[X] indicates code has been reviewed
+- [X] indicates code has been reviewed
 
 ## clang-format
 
