@@ -40,3 +40,6 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 * [Recreating the THX Deep Note](http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/)
 * http://earslap.com/article/recreating-the-thx-deep-note.html
 
+### Silly Fun
+
+* [Box 2D noise box](https://googlechromelabs.github.io/web-audio-samples/archive/stress-box/)
