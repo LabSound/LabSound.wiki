@@ -13,6 +13,7 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 * [Open DAW using WebAudio](https://github.com/pverrecchia/OpenDAW)
 * [Online FFT plotter](http://scistatcalc.blogspot.com/2013/12/fft-calculator.html)
 * [ImGui waveform visualizer](https://github.com/soulthreads/imgui-plot)
+* [WebAudio inspector](https://github.com/google/audion/)
 
 ## Synthesizers
 
