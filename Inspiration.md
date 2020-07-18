@@ -1,4 +1,4 @@
-There are a number of brilliant WebAudio resources out there, full of ideas and inspiration readily adapted to LabSound. This page lists a few.
+There are a number of brilliant Audio programming resources out there, full of ideas and inspiration readily adapted to LabSound. This page lists a few.
 
 ## Artists
 
@@ -18,6 +18,7 @@ There are a number of brilliant WebAudio resources out there, full of ideas and 
 ## Synthesizers
 
 * [Wavetable synthesizer](https://github.com/modosc/wavetable-synth)
+* [Vocal tract model](https://github.com/MegaLoler/Nanceloid)
 
 ## Technical Inspiration
 
