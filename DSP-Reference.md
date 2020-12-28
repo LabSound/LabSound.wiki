@@ -7,3 +7,7 @@
 # Noise
 
 * [Pink Noise](http://www.firstpr.com.au/dsp/pink-noise/)
+
+# Synthesizers
+
+* [DX7](https://github.com/webaudiomodules/webdx7) Yamaha DX7 implementation in C
