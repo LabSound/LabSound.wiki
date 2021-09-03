@@ -14,6 +14,7 @@ There are a number of brilliant Audio programming resources out there, full of i
 * [Online FFT plotter](http://scistatcalc.blogspot.com/2013/12/fft-calculator.html)
 * [ImGui waveform visualizer](https://github.com/soulthreads/imgui-plot)
 * [WebAudio inspector](https://github.com/google/audion/)
+* [Sound Shader (for vocals)](https://github.com/soundshader/soundshader.github.io)
 
 ## Synthesizers
 
