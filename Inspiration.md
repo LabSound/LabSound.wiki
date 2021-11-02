@@ -45,3 +45,4 @@ There are a number of brilliant Audio programming resources out there, full of i
 ### Silly Fun
 
 * [Box 2D noise box](https://googlechromelabs.github.io/web-audio-samples/archive/stress-box/)
+* [Reverse engineering the SN76477](http://www.righto.com/2017/04/reverse-engineering-76477-space.html?m=1)
