@@ -12,3 +12,7 @@
 # Synthesizers
 
 * [DX7](https://github.com/webaudiomodules/webdx7) Yamaha DX7 implementation in C
+
+# Resampling
+
+* [audio stretching](https://github.com/dbry/audio-stretch)
