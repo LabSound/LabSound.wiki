@@ -12,6 +12,7 @@
 # Synthesizers
 
 * [DX7](https://github.com/webaudiomodules/webdx7) Yamaha DX7 implementation in C
+* [Uhhyou](https://github.com/ryukau/UhhyouWebSynthesizers) Uhhyou's web based synthesizers
 
 # Resampling
 
