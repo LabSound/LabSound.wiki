@@ -16,6 +16,7 @@ There are a number of brilliant Audio programming resources out there, full of i
 * [WebAudio inspector](https://github.com/google/audion/)
 * [Sound Shader (for vocals)](https://github.com/soundshader/soundshader.github.io)
 * [Nightingale](https://github.com/jminor/nightingale)
+* [Beat and Tempo Tracking](https://github.com/michaelkrzyzaniak/Beat-and-Tempo-Tracking)
 
 ## Synthesizers
 
