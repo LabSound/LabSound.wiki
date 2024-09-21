@@ -23,6 +23,7 @@ There are a number of brilliant Audio programming resources out there, full of i
 * [Wavetable synthesizer](https://github.com/modosc/wavetable-synth)
 * [Vocal tract model](https://github.com/MegaLoler/Nanceloid)
 * [Senos music explorer](https://github.com/RuiVarela/Senos)
+* [Tulipcc rpi based synth](https://github.com/shorepine/tulipcc)
 
 ## Technical Inspiration
 
