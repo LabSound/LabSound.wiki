@@ -45,6 +45,7 @@ There are a number of brilliant Audio programming resources out there, full of i
 * [The THX Deep Note score](https://twitter.com/THX/status/1000077588415447040)
 * [Recreating the THX Deep Note](http://cdm.link/2015/04/thx-just-remade-deep-note-sound-awesome/)
 * http://earslap.com/article/recreating-the-thx-deep-note.html
+* [Recreation by Mark van de Wettering](https://github.com/brainwagon/thx)
 
 ### Silly Fun
 
